@@ -39,7 +39,7 @@ body {
   paint-order: stroke fill;
 }
 
-::selection {
-  background: #ff2a2a;
+ ::selection {
+  background: #0b3d91;
   color: #fff;
-}
+ }

@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import employeePhoto from '../assets/about/hero.png'
 
 const skillLogos = [
   { name: 'React', label: 'React', emoji: '⚛️' },
@@ -8,7 +9,7 @@ const skillLogos = [
 
 export default function AboutSection() {
   return (
-    <section id="about" className="relative overflow-hidden bg-[#ff2a2a] py-24 text-white">
+    <section id="about" className="relative overflow-hidden bg-[#0b3d91] py-24 text-white">
       <div className="mx-auto flex max-w-[1200px] flex-col gap-16 px-6 lg:flex-row lg:items-center lg:gap-10">
         <motion.div
           initial={{ opacity: 0, x: -40 }}
@@ -23,12 +24,16 @@ export default function AboutSection() {
             <div className="absolute -left-8 top-2 h-16 w-16 rounded-full bg-black/90" />
             <div className="absolute right-6 top-6 h-12 w-12 rounded-full border border-white/20 bg-white/10" />
             <div className="flex flex-col gap-6">
-              <div className="overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#111111] p-5 shadow-[0_30px_60px_rgba(0,0,0,0.25)]">
-                <div className="h-[320px] rounded-[1.5rem] bg-white/5" />
+              <div className="inline-flex w-fit max-w-full overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#111111] shadow-[0_30px_60px_rgba(0,0,0,0.25)]">
+                <img
+                  src={employeePhoto}
+                  alt="Employee photo"
+                  className="block h-auto max-w-full object-contain bg-black"
+                />
               </div>
               <div className="space-y-3 text-sm text-white/70">
                 <div className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 px-4 py-2">
-                  <span className="inline-block h-3 w-3 rounded-full bg-[#ff2a2a]" />
+                  <span className="inline-block h-3 w-3 rounded-full bg-[#0b3d91]" />
                   <span>Employee ID</span>
                 </div>
                 <p className="text-xs uppercase tracking-[0.3em] text-white/60">Developer pass</p>
@@ -44,9 +49,9 @@ export default function AboutSection() {
           className="space-y-10"
         >
           <h2 className="text-5xl font-black uppercase tracking-[-0.08em] text-black">Hello!</h2>
-          <div className="space-y-6 rounded-[2rem] border border-black/10 bg-black/10 p-8 shadow-[0_30px_80px_rgba(0,0,0,0.2)]">
+            <div className="space-y-6 rounded-[2rem] border border-black/10 bg-black/10 p-8 shadow-[0_30px_80px_rgba(0,0,0,0.2)]">
             <p className="text-lg leading-8 text-white/95">
-              I’m <span className="font-black uppercase text-black">Leeshark</span>, a full-stack developer building bold interfaces, scalable systems, and polished digital experiences for modern brands.
+              I’m <span className="font-black uppercase text-black">Harini</span>, an aspiring full-stack developer building bold interfaces, scalable systems, and polished digital experiences for modern brands.
             </p>
             <p className="max-w-2xl text-base leading-8 text-white/80">
               I blend creativity and engineering to deliver fast, responsive, and intuitive applications that feel premium and reliable on every device.
